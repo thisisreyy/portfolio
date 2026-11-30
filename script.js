@@ -188,8 +188,8 @@
   const cv = document.getElementById('cv-btn');
   if (cv) cv.addEventListener('click', () => {
     const a = document.createElement('a');
-    a.href = 'public/Aatreyee_Chatterjee_Software_Engineer_CV.docx';
-    a.download = 'Aatreyee_Chatterjee_Software_Engineer_CV.docx';
+    a.href = 'public/Aatreyee_Chatterjee_Polimi_CV_Updated.pdf';
+    a.download = 'Aatreyee_Chatterjee_CV.pdf';
     document.body.appendChild(a);
     a.click();
     a.remove();
