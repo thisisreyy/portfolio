@@ -1,5 +1,5 @@
 /* =====================================================================
-   REYFLIX — a Netflix-styled portfolio for Aatreyee Chatterjee
+   REYFLIX Â· a Netflix-styled portfolio for Aatreyee Chatterjee
    ===================================================================== */
 
 :root {
@@ -269,7 +269,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 @media (max-width: 640px) { .genres { grid-template-columns: 1fr; } }
 
 /* =====================================================================
-   Experience — episode list
+   Experience Â· episode list
    ===================================================================== */
 .exp { padding: 2rem var(--pad) 3rem; }
 .exp__season { color: var(--dim); font-weight: 400; font-size: 0.9rem; }
@@ -289,6 +289,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .tg-1 { background: linear-gradient(135deg, #2b1a4d, #7c3aed); }
 .tg-2 { background: linear-gradient(135deg, #0f2f3d, #0e9488); }
 .tg-3 { background: linear-gradient(135deg, #3d0b1e, #e50914); }
+.tg-4 { background: linear-gradient(135deg, #3a2908, #e0a845); }
 .episode__head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.45rem; }
 .episode__head h3 { font-size: 1.05rem; font-weight: 700; }
 .episode__dur { color: var(--dim); font-size: 0.8rem; white-space: nowrap; }
